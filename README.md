@@ -10,7 +10,7 @@ Previously, I worked on AI research at **Petrobras / TPN-USP** and quantitative 
 
 - **[Engenharia e Ação](https://github.com/BernardoTxr/hackathon-engenharia-acao)** — Hackathon Engenharia e Ação de São Paulo, 2026. A social-impact project exploring route optimization for urban-service teams, with an optimization notebook and a prototype interface.
 - **[Criptolé](https://github.com/BernardoTxr/Cear-Coin---Criptol-)** — **3rd place; R$5,000 prize.** Our FGV hackathon project on cryptocurrency portfolio allocation, combining market data, portfolio environments, and reinforcement-learning experiments.
-- **QuantBenito** — **Top 10 among 500+ teams**, Hackathon Quant Itaú 2024. Our team's quantitative-trading project. Public code release in preparation.
+- **[QuantBenito](https://github.com/BernardoTxr/QuantBenito)** — **Top 10 among 500+ teams**, Hackathon Quant Itaú 2024. Our team's quantitative-trading project.
 
 ## Personal projects
 
@@ -18,13 +18,13 @@ Previously, I worked on AI research at **Petrobras / TPN-USP** and quantitative 
 
   The app is in production, so its source stays private. The robots can practise for the entrance exam; they don't get the keys to the classroom.
 
-- **Wordoku** — A word-based Sudoku project with printable puzzles and LaTeX answer keys. A clean public code release is in preparation.
+- **[Wordoku](https://github.com/BernardoTxr/wordoku-showcase)** — A word-based Sudoku project with printable SVG puzzles, a standalone Python generator, and LaTeX answer keys.
 
 ## Courses
 
 - **[Raspberry Pi as a Firewall](https://github.com/BernardoTxr/Rpi-as-a-Firewall)** — A Digital Systems course project at Escola Politécnica da USP, combining a Raspberry Pi network setup, HTTP inspection, event logging, and a dashboard.
 - **[Cognos](https://github.com/BernardoTxr/cognos-front)** — A team hardware-and-software project for the Software Engineering course at Universidade de São Paulo. The public frontend presents the application and its cognitive-game interfaces; the backend is intentionally omitted from the public release.
-- **[ARMv7 and RISC-V Arithmetic Lab](https://github.com/isabelagregio/PCS3732-laboratorio-processadores)** — Arithmetic implementations from processor-lab coursework, including shift-and-add multiplication, integer division, and factorial. This links to our shared group repository.
+- **[ARMv7 and RISC-V Arithmetic Lab](https://github.com/isabelagregio/PCS3732-laboratorio-processadores)** — Arithmetic implementations from processor-lab coursework, including shift-and-add multiplication, integer division, and factorial. This links to our shared group repository. [Register interface and simulator guide](projects/arm-lab.md).
 
 ## Research
 
